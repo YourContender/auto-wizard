@@ -16,7 +16,7 @@ master:
   stage: deploy-prod
   when: manual
   only:
-    - master
+    - main
   script:
     - ssh-keyscan 159.69.69.110 >> ~/.ssh/known_hosts
     - ssh -T root@159.69.69.110 <<EOF
