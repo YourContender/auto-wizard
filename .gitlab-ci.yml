@@ -12,7 +12,7 @@ before_script:
   - chmod 644 ~/.ssh/known_hosts
   - echo -e "Host *\n\tStrictHostKeyChecking no\n\n" > ~/.ssh/config
 
-master:
+main:
   stage: deploy-prod
   when: manual
   only:
@@ -22,7 +22,7 @@ master:
     - ssh -T root@159.69.69.110 <<EOF
     - mkdir -p /docker/build-prod/aw-app-$CI_COMMIT_SHORT_SHA
     - cd /docker/build-prod/aw-app-$CI_COMMIT_SHORT_SHA
-    - git clone git@gitlab.com:vitaliy21730/aw-app.git . -b master
+    - git clone git@gitlab.com:vitaliy21730/aw.git . -b main
     - git reset --hard $CI_COMMIT_SHORT_SHA
     - git clean -df
     - docker build -t prod-aw-app . || {  exit 1; }
