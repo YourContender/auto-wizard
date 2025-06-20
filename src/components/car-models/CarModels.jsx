@@ -28,7 +28,10 @@ export const CarModels = ({ items }) => {
                         slidesPerView: 6,
                     },
                 }}
-                pagination={false}
+                pagination={{
+                    clickable: true,
+                    dynamicBullets: true,
+                }}
             >
                 {items.map((item, index) => (
                     <SwiperSlide key={index}>

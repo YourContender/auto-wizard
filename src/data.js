@@ -1101,7 +1101,7 @@ export const textForFeedbackComponentList = [
 	"Ви можете бути присутнім при ремонті авто, якщо забажаєте.",
 	"Фахівці з багаторічним досвідом роботи знайдуть рішення завдань будь-якої складності.",
 	"Ми за прозорість в цінах, тому ви відразу будете знати вартість ремонту вашого авто.",
-]
+];
 
 export const textForPreviewComponentPoints = [
 	"Велика кількість задоволених клієнтів",
@@ -1112,4 +1112,6 @@ export const textForPreviewComponentPoints = [
 	"Приємна та прозора цінова політика",
 	"Діють акційні пропозиції",
 	"Не нав'язуємо зайвих послуг"
-]
+];
+
+export const reviewsURL = "https://www.google.com/maps/place/%D0%A1%D1%82%D0%BE+%D0%90%D0%B2%D1%82%D0%BE%D1%81%D0%B5%D1%80%D0%B2%D1%96%D1%81+AutoWizard/@48.4516745,35.0146733,721m/data=!3m1!1e3!4m8!3m7!1s0x40dbe55355a2daf9:0x56d5ed5f936fd8b1!8m2!3d48.451671!4d35.0172482!9m1!1b1!16s%2Fg%2F11vbglwgty!5m1!1e1?entry=ttu&g_ep=EgoyMDI1MDYxNy4wIKXMDSoASAFQAw%3D%3D";

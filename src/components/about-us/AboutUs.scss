@@ -47,6 +47,26 @@
         margin: 30px 0;
         &-descr {
             padding-right: 20px;
+            &-btn {
+                display: inline-block;
+                margin-top: 20px;
+                padding: 10px 25px;
+                font-size: 20px;
+                font-weight: 700;
+                border-radius: 7px;
+                border: none;
+                cursor: pointer;
+                font-family: "Montserrat", serif;
+                text-transform: uppercase;
+                text-decoration: none;
+                transition: all 0.3s ease-in-out;
+                background-color: #d33535;
+                color: #eee8e8;
+                &:hover {
+                    background-color: rgb(240, 190, 190);
+                    color: #2b2b2b;
+                }
+            }
             span {
                 color: #2b2b2b;
                 font-family: "Montserrat", serif;
@@ -73,6 +93,7 @@
         &__content {
             flex-direction: column;
             width: 90%;
+            text-align: center;
             &-image {
                 margin-top: 20px;
                 text-align: center;
