@@ -1,6 +1,9 @@
 import React from 'react';
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination, Autoplay } from "swiper/modules";
+import "swiper/css";
+import "swiper/css/pagination";
+import "./slider.scss";
 import { Link } from 'react-router-dom';
 
 export const Slider = ({ items }) => {
@@ -25,7 +28,10 @@ export const Slider = ({ items }) => {
                     slidesPerView: 3,
                 },
             }}
-            pagination={false}
+            pagination={{
+                clickable: true,
+                dynamicBullets: true,
+            }}
         >
             {items.map((item, index) => (
                 <SwiperSlide key={index}>

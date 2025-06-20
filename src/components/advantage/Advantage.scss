@@ -80,6 +80,14 @@
     }
 }
 
+@media (max-width: 768px) {
+    .advantage {
+        &-title {
+            text-align: center;
+        }
+    }
+}
+
 @media (max-width: 576px) {
     .advantage {
         &-title {

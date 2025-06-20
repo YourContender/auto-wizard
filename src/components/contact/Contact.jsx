@@ -24,7 +24,13 @@ export const Contact = () => {
                                         style={{height: "25px", width: "50px" }}>
                                         <path fill="currentColor" d="M215.7 499.2C267 435 384 279.4 384 192C384 86 298 0 192 0S0 86 0 192c0 87.4 117 243 168.3 307.2c12.3 15.3 35.1 15.3 47.4 0zM192 128a64 64 0 1 1 0 128 64 64 0 1 1 0-128z"></path>
                                     </svg>
-                                    м. Дніпро, пров. Самаркандський, 2
+                                    <a 
+                                        href="https://maps.app.goo.gl/BaVxucB27sy2Q15H7"
+                                        target="_blank"
+                                        rel="noopener noreferrer"
+                                    >
+                                        м. Дніпро, пров. Самаркандський, 2
+                                    </a>
                                 </span>
                             </div>
                             <div className="contact__container-content-item">

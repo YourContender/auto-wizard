@@ -30,7 +30,7 @@ export function App() {
     
     return (
         <>
-            <ScrollToTop /> {/* Додаємо ScrollToTop перед Routes */}
+            <ScrollToTop /> 
             <Routes>
                 <Route path="/" element={<Home />} />
                 <Route path="/about" element={<About />} /> 

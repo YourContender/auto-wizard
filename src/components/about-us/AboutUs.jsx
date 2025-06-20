@@ -2,6 +2,7 @@ import React from 'react';
 import about from "../../images/about.webp"
 import "./AboutUs.scss";
 import { Advantage } from '../advantage/Advantage';
+import { reviewsURL } from '../../data';
 
 export const AboutUs = () => {
     return (
@@ -23,6 +24,14 @@ export const AboutUs = () => {
                         та поцікавитися на якому етапі ремонту знаходиться Ваш атомобіль.
                         Якщо ви обрали нас, Ви можете не перейматись, Ваше авто в надійних руках.
                     </span>
+                    <a 
+                        className="about__content-descr-btn"
+                        href={reviewsURL}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                    >
+                        Відгуки про нас
+                    </a>
                 </div>
 
                 <div className="about__content-image">

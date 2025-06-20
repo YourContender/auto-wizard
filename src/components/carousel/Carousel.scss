@@ -3,6 +3,9 @@
   margin: 0 auto;
   position: relative;
   margin-top: 60px;
+  h1 {
+    font-size: 30px;
+  }
 
   .swiper-button-prev,
   .swiper-button-next {
@@ -165,7 +168,7 @@
   .carousel-container {
       text-align: center;
       h1 {
-        font-size: 24px;
+        font-size: 30px;
       }
   }
   .carousel-btn-road {
