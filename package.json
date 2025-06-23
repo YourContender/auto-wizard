@@ -11,6 +11,7 @@
 		"prod": "npm run build && cross-env NODE_ENV=production node server"
 	},
 	"dependencies": {
+		"axios": "^1.10.0",
 		"compress": "^0.99.0",
 		"compression": "^1.8.0",
 		"cross-env": "^7.0.3",

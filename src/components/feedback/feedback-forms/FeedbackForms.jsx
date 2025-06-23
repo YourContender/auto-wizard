@@ -20,14 +20,38 @@ export const FeedbackForms = () => {
         return newErrors;
     };
 
-    const handleSubmit = (e) => {
+    const handleSubmit = async (e) => {
         e.preventDefault();
         const validationErrors = validate();
         if (Object.keys(validationErrors).length > 0) {
             setErrors(validationErrors);
         } else {
             setErrors({});
-            setSubmitted(true);
+    
+            try {
+                const response = await fetch('/send-message', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({
+                        name: formData.name,
+                        phone: formData.phone,
+                        message: formData.problem,
+                    }),
+                });
+    
+                if (!response.ok) {
+                    throw new Error('Network error');
+                }
+    
+                const data = await response.json();
+                console.log('Server response:', data);
+                setSubmitted(true); 
+            } catch (error) {
+                console.error('Error sending form:', error);
+                alert('Помилка при надсиланні форми. Спробуйте пізніше.');
+            }
         }
     };
 

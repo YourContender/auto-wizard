@@ -1,5 +1,6 @@
-import fs from 'node:fs/promises'
-import express from 'express'
+import axios from 'axios';
+import fs from 'node:fs/promises';
+import express from 'express';
 
 // Constants
 const isProduction = process.env.NODE_ENV === 'production'
@@ -34,6 +35,49 @@ let render;
 if (isProduction) {
     render = (await import('./dist/server/entry-server.js')).render
 }
+
+app.use(express.json())
+
+app.post('/send-message', async (req, res) => {
+    const { name, phone, message } = req.body;
+
+    if (!name || !phone || !message) {
+        return res.status(400).json({ error: 'Name, phone і message обовʼязкові' });
+    }
+
+    const text = `
+        ✉️ Нова заявка з сайту AutoWizard:
+        👤 Ім'я: ${name}
+        📞 Телефон: ${phone}
+        📝 Повідомлення: ${message}
+    `.trim()
+
+    try {
+        const response = await fetch('https://api.telegram.org/bot6584108585:AAF6eVZw9m9LRtKtxBxG3C4A9TU--7v6nOE/sendMessage', {
+            method: 'POST',
+            headers: {
+                'Content-Type': 'application/json',
+            },
+            body: JSON.stringify({
+                chat_id: '-950403747',
+                text: text,
+            }),
+        })
+    
+        if (!response.ok) {
+          throw new Error('Telegram API error')
+        }
+    
+        const data = await response.json()
+        console.log('Telegram response:', data)
+    
+        return res.status(200).json({ success: true, message: 'Повідомлення відправлено' })
+    } catch (error) {
+        console.error('Error sending Telegram message:', error)
+        return res.status(500).json({ error: 'Помилка відправки повідомлення' })
+    }
+})
+
 app.use('*all', async (req, res) => {
     let lastTime = +(new Date());
     let firstTime = +(new Date());
