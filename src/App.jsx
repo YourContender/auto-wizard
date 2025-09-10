@@ -24,6 +24,7 @@ import { CompucterDiagnostic } from './pages/pages-diagnostics/CompucterDiagnost
 import { ChassisDiagnostic } from './pages/pages-diagnostics/ChassisDiagnostic.jsx';
 import { TransmissionDiagnostic } from './pages/pages-diagnostics/TransmissionDiagnostic.jsx';
 import { BeforePurchaseDiagnostic } from './pages/pages-diagnostics/BeforePurchaseDiagnostic.jsx';
+import { WeldingWorks } from './pages/pages-services/WeldingWorks.jsx';
 
 export function App() {   
     const [currentServiceFromList, setCurrentServiceFormList] = useState([]);
@@ -51,6 +52,7 @@ export function App() {
                 <Route path="/repair/ruleve-keruvannya" element={<SteeringPage />} /> 
                 <Route path="/repair/pidviska" element={<PendantPage />} /> 
                 <Route path="/repair/remont-vyhlopnoj-sistemy" element={<ExhaustSystem />} /> 
+                <Route path="/repair/zvaruvalna-robota" element={<WeldingWorks />} /> 
                 <Route path="/diagnostica/computerna-diagnostica" element={<CompucterDiagnostic />} /> 
                 <Route path="/diagnostica/diagnostica-hodovoi" element={<ChassisDiagnostic />} /> 
                 <Route path="/diagnostica/diagnostica-kpp" element={<TransmissionDiagnostic />} /> 
