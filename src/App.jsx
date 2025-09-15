@@ -25,6 +25,19 @@ import { ChassisDiagnostic } from './pages/pages-diagnostics/ChassisDiagnostic.j
 import { TransmissionDiagnostic } from './pages/pages-diagnostics/TransmissionDiagnostic.jsx';
 import { BeforePurchaseDiagnostic } from './pages/pages-diagnostics/BeforePurchaseDiagnostic.jsx';
 import { WeldingWorks } from './pages/pages-services/WeldingWorks.jsx';
+import { Weld } from './pages/pages-services-list/Weld.jsx';
+import { ComplexWeldingWorks } from './pages/pages-weld/ComplexWeldingWorks.jsx';
+import { ReplaceThreshold } from './pages/pages-weld/ReplaceThreshold.jsx';
+import { ReplaceWing } from './pages/pages-weld/ReplaceWing.jsx';
+import { ReplaceRoof } from './pages/pages-weld/ReplaceRoof.jsx';
+import { ReplaceQuarter } from './pages/pages-weld/ReplaceQuarter.jsx';
+import { ReplaceBackPanel } from './pages/pages-weld/ReplaceBackPanel.jsx';
+import { WeldingSpars } from './pages/pages-weld/WeldingSpars.jsx';
+import { WeldindBottom } from './pages/pages-weld/WeldindBottom.jsx';
+import { WeldingMuffler } from './pages/pages-weld/WeldingMuffler.jsx';
+import { PreparationBody } from './pages/pages-weld/PreparationBody.jsx';
+import { WeldingFrame } from './pages/pages-weld/WeldingFrame.jsx';
+import { WeldingUndercarriage } from './pages/pages-weld/WeldingUndercarriage.jsx';
 
 export function App() {   
     const [currentServiceFromList, setCurrentServiceFormList] = useState([]);
@@ -39,6 +52,7 @@ export function App() {
                 <Route path="/price" element={<Prices />} /> 
                 <Route path="/service" element={<Services setCurrService={setCurrentServiceFormList}/>} /> 
                 <Route path="/repair" element={<Repair/>}/>
+                <Route path="/zvaruvannya" element={<Weld/>}/>
                 <Route path="/tehobsluzhivanie" element={<Tech/>}/>
                 <Route path="/diagnostica" element={<Diagnostic/>}/>
                 <Route path="/sale" element={<Sale/>}/>
@@ -57,6 +71,19 @@ export function App() {
                 <Route path="/diagnostica/diagnostica-hodovoi" element={<ChassisDiagnostic />} /> 
                 <Route path="/diagnostica/diagnostica-kpp" element={<TransmissionDiagnostic />} /> 
                 <Route path="/diagnostica/diagnostica-pered-pokupkoi" element={<BeforePurchaseDiagnostic />} />
+
+                <Route path="/zvaruvannya/kompleksni" element={<ComplexWeldingWorks />} />
+                <Route path="/zvaruvannya/porig" element={<ReplaceThreshold />} />
+                <Route path="/zvaruvannya/arka-kryla" element={<ReplaceWing />} />
+                <Route path="/zvaruvannya/dakh" element={<ReplaceRoof />} />
+                <Route path="/zvaruvannya/chvert" element={<ReplaceQuarter />} />
+                <Route path="/zvaruvannya/panel" element={<ReplaceBackPanel />} />
+                <Route path="/zvaruvannya/lonzheron" element={<WeldingSpars />} />
+                <Route path="/zvaruvannya/dnyshche" element={<WeldindBottom />} />
+                <Route path="/zvaruvannya/hlushnyk" element={<WeldingMuffler />} />
+                <Route path="/zvaruvannya/ryhtuvalni" element={<PreparationBody />} />
+                <Route path="/zvaruvannya/frame" element={<WeldingFrame />} />
+                <Route path="/zvaruvannya/hodova" element={<WeldingUndercarriage />} />
             </Routes>
         </>
     )

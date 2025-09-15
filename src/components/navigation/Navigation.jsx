@@ -7,7 +7,7 @@ export const Navigation = ({ title, position, secondPosition, path }) => {
         <nav className="navigation">
             <div className="navigation_container">
                 <div className="navigation-title">
-                    <h2>{title}</h2>
+                    <h1>{title}</h1>
                 </div>
                 {
                     secondPosition ? 
