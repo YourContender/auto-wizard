@@ -2,10 +2,13 @@ import { useState } from "react";
 import logo from "../../images/logo.svg";
 import "./Header.scss";
 import { Link } from "react-router-dom";
+import { useEffect } from "react";
+import { useLocation } from "react-router-dom";
 
 export const Header = () => {
     const [isMenuOpen, setIsMenuOpen] = useState(false);
-
+    const location = useLocation();
+    
     const toggleMenu = () => {
         setIsMenuOpen((prev) => {
             const newState = !prev;
@@ -19,6 +22,11 @@ export const Header = () => {
             return newState;
         });
     };
+
+    useEffect(() => {
+        setIsMenuOpen(false);
+        document.body.classList.remove("no-scroll");
+    }, [location]);
 
     return (
         <header className="header">
@@ -47,6 +55,9 @@ export const Header = () => {
                             </Link>
                             <Link to="/tehobsluzhivanie" className="link-item">
                                 ТО
+                            </Link>
+                            <Link to="/zvaruvannya" className="link-item">
+                                Зварювання
                             </Link>
                             <Link to="/diagnostica" className="link-item">
                                 Діагностика
@@ -101,6 +112,9 @@ export const Header = () => {
                     </Link>
                     <Link to="/tehobsluzhivanie" className="header__side-menu-link" onClick={toggleMenu}>
                         ТО
+                    </Link>
+                    <Link to="/zvaruvannya" className="header__side-menu-link" onClick={toggleMenu}>
+                        Зварювання
                     </Link>
                     <Link to="/diagnostica" className="header__side-menu-link" onClick={toggleMenu}>
                         Діагностика

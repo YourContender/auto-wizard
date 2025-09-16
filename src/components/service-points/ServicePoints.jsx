@@ -10,7 +10,7 @@ const services = [
     { title: "Ремонт", img: point1, path: "/repair", alt: "Ілюстрація до ремонту автомобіля" },
     { title: "Діагностика", img: point3, path: "/diagnostica", alt: "Ілюстрація до діагностики автомобіля" },
     { title: "Технічне обслуговування", img: point2, path: "/tehobsluzhivanie", alt: "Ілюстрація до технічного обслуговування автомобіля" },
-    { title: "Акційні пропозиції", img: point4, path: "/sale", alt: "Ілюстрація до акційних пропозицій автосервісу" },
+    { title: "Зварювальні роботи", img: point4, path: "/zvaruvannya", alt: "Ілюстрація до акційних пропозицій автосервісу" },
 ];
 
 export const ServicePoints = () => {

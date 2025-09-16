@@ -22,6 +22,7 @@ export const SelectedService = ({ title }) => {
                         return (
                             <div className="selected__container-wrap" key={index}>
                                 <div className="selected__container-wrap-descr">
+                                    {item.h2 ? <h2>{item.h2}</h2>: ""}
                                     <span>{item.description}</span>
                                     <button onClick={() => scrollToSection("price")}>Вартість послуг</button>
                                 </div>
