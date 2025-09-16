@@ -1,2 +1,3 @@
+Sitemap: https://autowizard.in.ua/sitemap.xml
 User-agent: *
 Disallow:
