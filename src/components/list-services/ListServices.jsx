@@ -2,8 +2,10 @@ import React from 'react';
 import "./ListServices.scss";
 import { Link } from 'react-router-dom';
 import { Contact } from '../contact/Contact';
+import { TextServicesPages } from '../text-for-services-pages/TextServicesPages';
+import { blockTextForWeld } from '../../data';
 
-export const ListServices = ({ list, types }) => {
+export const ListServices = ({ list, types, place }) => {
 
     return (
         <section className="list-services">
@@ -39,6 +41,9 @@ export const ListServices = ({ list, types }) => {
                     }
                 </div>
             </div>
+            
+            <TextServicesPages list={blockTextForWeld} currentType={types} place={place}/>
+                            
             <Contact/>
         </section>
     )
