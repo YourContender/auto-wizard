@@ -1,0 +1,76 @@
+.text_container {
+    width: 100%;
+    padding: 0 15px; 
+
+    &-block {
+        max-width: 1200px;
+        margin: 0 auto;
+        text-align: center;
+        padding: 25px 0 0 0;
+
+        &-title,
+        &-descr,
+        &-title-mobile,
+        &-descr-mobile {
+            font-family: "Montserrat", serif;
+            color: #2b2b2b;
+        }
+
+        &-title, &-title-mobile {
+            font-size: 30px;
+            margin-bottom: 5px;
+            letter-spacing: 1px;
+        }
+
+        &-descr, &-descr-mobile {
+            font-size: 20px;
+            letter-spacing: 1px;
+        }
+        &-descr-mobile {
+            display: none;
+        }
+    }
+
+}
+
+@media (max-width: 1024px) {
+    .text_container-block {
+        &-title {
+            font-size: 26px;
+        }
+        &-descr {
+            font-size: 18px;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .text_container-block {
+        padding: 20px 0;
+
+        &-title {
+            font-size: 22px;
+        }
+        &-descr {
+            font-size: 16px;
+        }
+    }
+}
+
+@media (max-width: 480px) {
+    .text_container-block {
+        padding: 20px 0 0 0;
+        margin-bottom: -15px;
+
+        &-title {
+            font-size: 22px;
+        }
+        &-descr {
+            display: none;
+        }
+        &-descr-mobile {
+            display: block;
+            margin-bottom: 40px;
+        }
+    }
+}
