@@ -38,6 +38,7 @@ import { WeldingMuffler } from './pages/pages-weld/WeldingMuffler.jsx';
 import { PreparationBody } from './pages/pages-weld/PreparationBody.jsx';
 import { WeldingFrame } from './pages/pages-weld/WeldingFrame.jsx';
 import { WeldingUndercarriage } from './pages/pages-weld/WeldingUndercarriage.jsx';
+import { NotFound } from './pages/NotFound.jsx';
 
 export function App() {   
     const [currentServiceFromList, setCurrentServiceFormList] = useState([]);
@@ -56,6 +57,7 @@ export function App() {
                 <Route path="/tehobsluzhivanie" element={<Tech/>}/>
                 <Route path="/diagnostica" element={<Diagnostic/>}/>
                 <Route path="/sale" element={<Sale/>}/>
+                <Route path="*" element={<NotFound/>}/>
 
                 <Route path="/repair/halmivna-sistema" element={<BrakeSystem />} /> 
                 <Route path="/repair/kpp" element={<RepairKPP />} /> 
