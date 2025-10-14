@@ -8,7 +8,7 @@ export const ReplaceWing = () => {
     return (
         <div>
             <Header/>
-            <Navigation title="Заміна крила" position="Зварювання" secondPosition="Заміна крила" path="/zvaruvannya"/>
+            <Navigation title="Заміна крила" position="Кузовні роботи" secondPosition="Заміна крила" path="/kuzovna-robota"/>
             <SelectedService title="Заміна крила"/>
             <Footer/>
         </div>

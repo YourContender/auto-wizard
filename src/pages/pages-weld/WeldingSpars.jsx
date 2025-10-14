@@ -8,7 +8,7 @@ export const WeldingSpars = () => {
     return (
         <div>
             <Header/>
-            <Navigation title="Зварювання лонжеронів" position="Зварювання" secondPosition="Зварювання лонжеронів" path="/zvaruvannya"/>
+            <Navigation title="Зварювання лонжеронів" position="Кузовні роботи" secondPosition="Зварювання лонжеронів" path="/kuzovna-robota"/>
             <SelectedService title="Зварювання лонжеронів"/>
             <Footer/>
         </div>

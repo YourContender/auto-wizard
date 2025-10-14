@@ -8,7 +8,7 @@ export const WeldingFrame = () => {
     return (
         <div>
             <Header/>
-            <Navigation title="Зварювання рами" position="Зварювання" secondPosition="Зварювання рами" path="/zvaruvannya"/>
+            <Navigation title="Зварювання рами" position="Кузовні роботи" secondPosition="Зварювання рами" path="/kuzovna-robota"/>
             <SelectedService title="Зварювання рами / підсилювачів"/>
             <Footer/>
         </div>

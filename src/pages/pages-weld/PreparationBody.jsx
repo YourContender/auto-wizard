@@ -8,7 +8,7 @@ export const PreparationBody = () => {
     return (
         <div>
             <Header/>
-            <Navigation title="Рихтування кузова" position="Зварювання" secondPosition="Рихтування кузова" path="/zvaruvannya"/>
+            <Navigation title="Рихтування кузова" position="Кузовні роботи" secondPosition="Рихтування кузова" path="/kuzovna-robota"/>
             <SelectedService title="Рихтування кузовних елементів"/>
             <Footer/>
         </div>

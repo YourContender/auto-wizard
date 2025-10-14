@@ -8,7 +8,7 @@ export const ReplaceQuarter = () => {
     return (
         <div>
             <Header/>
-            <Navigation title="Заміна чверті" position="Зварювання" secondPosition="Заміна чверті" path="/zvaruvannya"/>
+            <Navigation title="Заміна чверті" position="Кузовні роботи" secondPosition="Заміна чверті" path="/kuzovna-robota"/>
             <SelectedService title="Заміна чверті кузова"/>
             <Footer/>
         </div>

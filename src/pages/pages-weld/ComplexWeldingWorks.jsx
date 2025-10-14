@@ -8,7 +8,7 @@ export const ComplexWeldingWorks = () => {
     return (
         <div>
             <Header/>
-            <Navigation title="Комплексні зварювальні роботи" position="Зварювання" secondPosition="Комплексне зварювання" path="/zvaruvannya"/>
+            <Navigation title="Комплексні зварювальні роботи" position="Кузовні роботи" secondPosition="Комплексне зварювання" path="/kuzovna-robota"/>
             <SelectedService title="Комплексні зварювальні роботи"/>
             <Footer/>
         </div>

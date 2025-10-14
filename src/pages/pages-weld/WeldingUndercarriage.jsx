@@ -8,7 +8,7 @@ export const WeldingUndercarriage = () => {
     return (
         <div>
             <Header/>
-            <Navigation title="Зварювання ходової частини" position="Зварювання" secondPosition="Зварювання ходової частини" path="/zvaruvannya"/>
+            <Navigation title="Зварювання ходової частини" position="Кузовні роботи" secondPosition="Зварювання ходової частини" path="/kuzovna-robota"/>
             <SelectedService title="Зварювання ходової частини"/>
             <Footer/>
         </div>

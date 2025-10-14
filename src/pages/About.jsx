@@ -5,7 +5,7 @@ import { AboutUs } from '../components/about-us/AboutUs';
 import { Navigation } from '../components/navigation/Navigation';
 import { Contact } from '../components/contact/Contact';
 
-export const About = () => {
+export const About = ({state}) => {
     return (
         <div>
             <Header/>

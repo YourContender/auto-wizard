@@ -8,7 +8,7 @@ export const ReplaceRoof = () => {
     return (
         <div>
             <Header/>
-            <Navigation title="Заміна даху" position="Зварювання" secondPosition="Заміна даху" path="/zvaruvannya"/>
+            <Navigation title="Заміна даху" position="Кузовні роботи" secondPosition="Заміна даху" path="/kuzovna-robota"/>
             <SelectedService title="Заміна даху"/>
             <Footer/>
         </div>

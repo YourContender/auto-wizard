@@ -8,7 +8,7 @@ export const WeldindBottom = () => {
     return (
         <div>
             <Header/>
-            <Navigation title="Зварювання днища" position="Зварювання" secondPosition="Зварювання днища" path="/zvaruvannya"/>
+            <Navigation title="Зварювання днища" position="Кузовні роботи" secondPosition="Зварювання днища" path="/kuzovna-robota"/>
             <SelectedService title="Зварювання днища"/>
             <Footer/>
         </div>

@@ -15,12 +15,12 @@
         <priority>0.80</priority>
     </url>
     <url>
-        <loc>https://autowizard.in.ua/tehobsluzhivanie</loc>
+        <loc>https://autowizard.in.ua/tehobslugovuvannya</loc>
         <lastmod>2025-09-16T13:46:53+00:00</lastmod>
         <priority>0.80</priority>
     </url>
     <url>
-        <loc>https://autowizard.in.ua/zvaruvannya</loc>
+        <loc>https://autowizard.in.ua/kuzovna-robota</loc>
         <lastmod>2025-09-16T13:46:53+00:00</lastmod>
         <priority>0.80</priority>
     </url>
@@ -90,63 +90,83 @@
         <priority>0.64</priority>
     </url>
     <url>
-        <loc>https://autowizard.in.ua/zvaruvannya/porig</loc>
+        <loc>https://autowizard.in.ua/repair/promivka</loc>
+        <lastmod>2025-10-14T13:46:53+00:00</lastmod>
+        <priority>0.64</priority>
+    </url>
+    <url>
+        <loc>https://autowizard.in.ua/repair/chystka-vpysku</loc>
+        <lastmod>2025-10-14T13:46:53+00:00</lastmod>
+        <priority>0.64</priority>
+    </url>
+    <url>
+        <loc>https://autowizard.in.ua/repair/zamina-skla</loc>
+        <lastmod>2025-10-14T13:46:53+00:00</lastmod>
+        <priority>0.64</priority>
+    </url>
+    <url>
+        <loc>https://autowizard.in.ua/kuzovna-robota/porig</loc>
         <lastmod>2025-09-16T13:46:53+00:00</lastmod>
         <priority>0.64</priority>
     </url>
     <url>
-        <loc>https://autowizard.in.ua/zvaruvannya/arka-kryla</loc>
+        <loc>https://autowizard.in.ua/kuzovna-robota/arka-kryla</loc>
         <lastmod>2025-09-16T13:46:53+00:00</lastmod>
         <priority>0.64</priority>
     </url>
     <url>
-        <loc>https://autowizard.in.ua/zvaruvannya/dakh</loc>
+        <loc>https://autowizard.in.ua/kuzovna-robota/dakh</loc>
         <lastmod>2025-09-16T13:46:53+00:00</lastmod>
         <priority>0.64</priority>
     </url>
     <url>
-        <loc>https://autowizard.in.ua/zvaruvannya/chvert</loc>
+        <loc>https://autowizard.in.ua/kuzovna-robota/chvert</loc>
         <lastmod>2025-09-16T13:46:53+00:00</lastmod>
         <priority>0.64</priority>
     </url>
     <url>
-        <loc>https://autowizard.in.ua/zvaruvannya/panel</loc>
+        <loc>https://autowizard.in.ua/kuzovna-robota/panel</loc>
         <lastmod>2025-09-16T13:46:53+00:00</lastmod>
         <priority>0.64</priority>
     </url>
     <url>
-        <loc>https://autowizard.in.ua/zvaruvannya/lonzheron</loc>
+        <loc>https://autowizard.in.ua/kuzovna-robota/lonzheron</loc>
         <lastmod>2025-09-16T13:46:53+00:00</lastmod>
         <priority>0.64</priority>
     </url>
     <url>
-        <loc>https://autowizard.in.ua/zvaruvannya/dnyshche</loc>
+        <loc>https://autowizard.in.ua/kuzovna-robota/dnyshche</loc>
         <lastmod>2025-09-16T13:46:53+00:00</lastmod>
         <priority>0.64</priority>
     </url>
     <url>
-        <loc>https://autowizard.in.ua/zvaruvannya/hlushnyk</loc>
+        <loc>https://autowizard.in.ua/kuzovna-robota/hlushnyk</loc>
         <lastmod>2025-09-16T13:46:53+00:00</lastmod>
         <priority>0.64</priority>
     </url>
     <url>
-        <loc>https://autowizard.in.ua/zvaruvannya/ryhtuvalni</loc>
+        <loc>https://autowizard.in.ua/kuzovna-robota/ryhtuvalni</loc>
         <lastmod>2025-09-16T13:46:53+00:00</lastmod>
         <priority>0.64</priority>
     </url>
     <url>
-        <loc>https://autowizard.in.ua/zvaruvannya/kompleksni</loc>
+        <loc>https://autowizard.in.ua/kuzovna-robota/kompleksni</loc>
         <lastmod>2025-09-16T13:46:53+00:00</lastmod>
         <priority>0.64</priority>
     </url>
     <url>
-        <loc>https://autowizard.in.ua/zvaruvannya/frame</loc>
+        <loc>https://autowizard.in.ua/kuzovna-robota/frame</loc>
         <lastmod>2025-09-16T13:46:53+00:00</lastmod>
         <priority>0.64</priority>
     </url>
     <url>
-        <loc>https://autowizard.in.ua/zvaruvannya/hodova</loc>
+        <loc>https://autowizard.in.ua/kuzovna-robota/hodova</loc>
         <lastmod>2025-09-16T13:46:53+00:00</lastmod>
+        <priority>0.64</priority>
+    </url>
+    <url>
+        <loc>https://autowizard.in.ua/kuzovna-robota/anticor</loc>
+        <lastmod>2025-10-14T13:46:53+00:00</lastmod>
         <priority>0.64</priority>
     </url>
     <url>

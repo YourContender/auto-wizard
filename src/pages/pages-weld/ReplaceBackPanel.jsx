@@ -8,7 +8,7 @@ export const ReplaceBackPanel = () => {
     return (
         <div>
             <Header/>
-            <Navigation title="Заміна задньої панелі" position="Зварювання" secondPosition="Заміна задньої панелі" path="/zvaruvannya"/>
+            <Navigation title="Заміна задньої панелі" position="Кузовні роботи" secondPosition="Заміна задньої панелі" path="/kuzovna-robota"/>
             <SelectedService title="Заміна задньої панелі"/>
             <Footer/>
         </div>

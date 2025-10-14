@@ -6,7 +6,7 @@ import { About } from './pages/About.jsx';
 import { ContactPage } from './pages/ContactPage.jsx';
 import { ScrollToTop } from './helpers/ScrollToTop.jsx';
 import './App.css';
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import { BrakeSystem } from './pages/pages-services/BrakeSystem.jsx';
 import { RepairKPP } from './pages/pages-services/RepairKPP.jsx';
 import { CoolingSystem } from './pages/pages-services/CoolingSystem.jsx';
@@ -39,6 +39,10 @@ import { PreparationBody } from './pages/pages-weld/PreparationBody.jsx';
 import { WeldingFrame } from './pages/pages-weld/WeldingFrame.jsx';
 import { WeldingUndercarriage } from './pages/pages-weld/WeldingUndercarriage.jsx';
 import { NotFound } from './pages/NotFound.jsx';
+import { GlassReplace } from './pages/pages-services/GlassReplace.jsx';
+import { OvenWashing } from './pages/pages-services/OvenWashing.jsx';
+import { CleaningTheIntake } from './pages/pages-services/CleaningTheIntake.jsx';
+import { Anticor } from './pages/pages-weld/Anticor.jsx';
 
 export function App() {   
     const [currentServiceFromList, setCurrentServiceFormList] = useState([]);
@@ -53,8 +57,8 @@ export function App() {
                 <Route path="/price" element={<Prices />} /> 
                 <Route path="/service" element={<Services setCurrService={setCurrentServiceFormList}/>} /> 
                 <Route path="/repair" element={<Repair/>}/>
-                <Route path="/zvaruvannya" element={<Weld/>}/>
-                <Route path="/tehobsluzhivanie" element={<Tech/>}/>
+                <Route path="/kuzovna-robota" element={<Weld/>}/>
+                <Route path="/tehobslugovuvannya" element={<Tech/>}/>
                 <Route path="/diagnostica" element={<Diagnostic/>}/>
                 <Route path="/sale" element={<Sale/>}/>
                 <Route path="*" element={<NotFound/>}/>
@@ -64,28 +68,33 @@ export function App() {
                 <Route path="/repair/sistema-oholodzhennya" element={<CoolingSystem />} /> 
                 <Route path="/repair/dvigun" element={<RepairMotor />} /> 
                 <Route path="/repair/palivna-sistema" element={<FuelSystem />} /> 
+                <Route path="/repair/zamina-skla" element={<GlassReplace />} /> 
+                <Route path="/repair/promivka" element={<OvenWashing />} /> 
+                <Route path="/repair/chystka-vpysku" element={<CleaningTheIntake />} /> 
                 <Route path="/repair/sczeplennya" element={<ClutchPage />} /> 
                 <Route path="/repair/ruleve-keruvannya" element={<SteeringPage />} /> 
                 <Route path="/repair/pidviska" element={<PendantPage />} /> 
                 <Route path="/repair/remont-vyhlopnoj-sistemy" element={<ExhaustSystem />} /> 
                 <Route path="/repair/zvaruvalna-robota" element={<WeldingWorks />} /> 
+
                 <Route path="/diagnostica/computerna-diagnostica" element={<CompucterDiagnostic />} /> 
                 <Route path="/diagnostica/diagnostica-hodovoi" element={<ChassisDiagnostic />} /> 
                 <Route path="/diagnostica/diagnostica-kpp" element={<TransmissionDiagnostic />} /> 
                 <Route path="/diagnostica/diagnostica-pered-pokupkoi" element={<BeforePurchaseDiagnostic />} />
 
-                <Route path="/zvaruvannya/kompleksni" element={<ComplexWeldingWorks />} />
-                <Route path="/zvaruvannya/porig" element={<ReplaceThreshold />} />
-                <Route path="/zvaruvannya/arka-kryla" element={<ReplaceWing />} />
-                <Route path="/zvaruvannya/dakh" element={<ReplaceRoof />} />
-                <Route path="/zvaruvannya/chvert" element={<ReplaceQuarter />} />
-                <Route path="/zvaruvannya/panel" element={<ReplaceBackPanel />} />
-                <Route path="/zvaruvannya/lonzheron" element={<WeldingSpars />} />
-                <Route path="/zvaruvannya/dnyshche" element={<WeldindBottom />} />
-                <Route path="/zvaruvannya/hlushnyk" element={<WeldingMuffler />} />
-                <Route path="/zvaruvannya/ryhtuvalni" element={<PreparationBody />} />
-                <Route path="/zvaruvannya/frame" element={<WeldingFrame />} />
-                <Route path="/zvaruvannya/hodova" element={<WeldingUndercarriage />} />
+                <Route path="/kuzovna-robota/kompleksni" element={<ComplexWeldingWorks />} />
+                <Route path="/kuzovna-robota/porig" element={<ReplaceThreshold />} />
+                <Route path="/kuzovna-robota/arka-kryla" element={<ReplaceWing />} />
+                <Route path="/kuzovna-robota/dakh" element={<ReplaceRoof />} />
+                <Route path="/kuzovna-robota/chvert" element={<ReplaceQuarter />} />
+                <Route path="/kuzovna-robota/panel" element={<ReplaceBackPanel />} />
+                <Route path="/kuzovna-robota/lonzheron" element={<WeldingSpars />} />
+                <Route path="/kuzovna-robota/dnyshche" element={<WeldindBottom />} />
+                <Route path="/kuzovna-robota/hlushnyk" element={<WeldingMuffler />} />
+                <Route path="/kuzovna-robota/ryhtuvalni" element={<PreparationBody />} />
+                <Route path="/kuzovna-robota/frame" element={<WeldingFrame />} />
+                <Route path="/kuzovna-robota/hodova" element={<WeldingUndercarriage />} />
+                <Route path="/kuzovna-robota/anticor" element={<Anticor />} /> 
             </Routes>
         </>
     )

@@ -8,7 +8,7 @@ export const ReplaceThreshold = () => {
     return (
         <div>
             <Header/>
-            <Navigation title="Заміна порога" position="Зварювання" secondPosition="Заміна порога" path="/zvaruvannya"/>
+            <Navigation title="Заміна порога" position="Кузовні роботи" secondPosition="Заміна порога" path="/kuzovna-robota"/>
             <SelectedService title="Повна заміна порога"/>
             <Footer/>
         </div>

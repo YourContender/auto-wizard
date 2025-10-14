@@ -37,7 +37,10 @@
                         padding: 0 20px;
                         font-family: "Montserrat", serif;
                         font-size: 20px;
-
+                        margin-top: 20px;
+                            .bold {
+                                font-weight: 900;
+                            }
                     }
                     &-btn {
                         display: flex;

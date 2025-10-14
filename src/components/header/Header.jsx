@@ -53,11 +53,11 @@ export const Header = () => {
                             <Link to="/repair" className="link-item">
                                Ремонт
                             </Link>
-                            <Link to="/tehobsluzhivanie" className="link-item">
+                            <Link to="/tehobslugovuvannya" className="link-item">
                                 ТО
                             </Link>
-                            <Link to="/zvaruvannya" className="link-item">
-                                Зварювання
+                            <Link to="/kuzovna-robota" className="link-item">
+                                Кузовні роботи
                             </Link>
                             <Link to="/diagnostica" className="link-item">
                                 Діагностика
@@ -110,11 +110,11 @@ export const Header = () => {
                     <Link to="/repair" className="header__side-menu-link" onClick={toggleMenu}>
                         Ремонт
                     </Link>
-                    <Link to="/tehobsluzhivanie" className="header__side-menu-link" onClick={toggleMenu}>
+                    <Link to="/tehobslugovuvannya" className="header__side-menu-link" onClick={toggleMenu}>
                         ТО
                     </Link>
-                    <Link to="/zvaruvannya" className="header__side-menu-link" onClick={toggleMenu}>
-                        Зварювання
+                    <Link to="/kuzovna-robota" className="header__side-menu-link" onClick={toggleMenu}>
+                        Кузовні роботи
                     </Link>
                     <Link to="/diagnostica" className="header__side-menu-link" onClick={toggleMenu}>
                         Діагностика

@@ -1,4 +1,3 @@
-import React from 'react'
 import { Header } from '../../components/header/Header'
 import { Footer } from '../../components/footer/Footer'
 import { ListServices } from '../../components/list-services/ListServices'
@@ -11,7 +10,7 @@ export const Weld = () => {
     return (
         <div>
             <Header/>
-            <Navigation title="Послуги з зварювання" position="Зварювання"/>
+            <Navigation title="Кузовні роботи" position="Кузовні роботи"/>
             <TextServicesPages list={blockTextForWeld} currentType="weld" place="top"/>
             <ListServices list={configService} types="weld" place="bottom"/>
             <Footer/>

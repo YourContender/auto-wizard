@@ -8,7 +8,7 @@ export const WeldingMuffler = () => {
     return (
         <div>
             <Header/>
-            <Navigation title="Зварювання глушника" position="Зварювання" secondPosition="Зварювання глушника" path="/zvaruvannya"/>
+            <Navigation title="Зварювання глушника" position="Кузовні роботи" secondPosition="Зварювання глушника" path="/kuzovna-robota"/>
             <SelectedService title="Зварювання глушника"/>
             <Footer/>
         </div>

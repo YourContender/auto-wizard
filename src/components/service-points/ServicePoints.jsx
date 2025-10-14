@@ -9,8 +9,8 @@ import { Link } from 'react-router-dom';
 const services = [
     { title: "Ремонт", img: point1, path: "/repair", alt: "Ілюстрація до ремонту автомобіля" },
     { title: "Діагностика", img: point3, path: "/diagnostica", alt: "Ілюстрація до діагностики автомобіля" },
-    { title: "Технічне обслуговування", img: point2, path: "/tehobsluzhivanie", alt: "Ілюстрація до технічного обслуговування автомобіля" },
-    { title: "Зварювальні роботи", img: point4, path: "/zvaruvannya", alt: "Ілюстрація до акційних пропозицій автосервісу" },
+    { title: "Технічне обслуговування", img: point2, path: "/tehobslugovuvannya", alt: "Ілюстрація до технічного обслуговування автомобіля" },
+    { title: "Кузовні роботи", img: point4, path: "/kuzovna-robota", alt: "Ілюстрація до акційних пропозицій автосервісу" },
 ];
 
 export const ServicePoints = () => {
