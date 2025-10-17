@@ -55,7 +55,7 @@ export const Footer = () => {
                                 target="_blank"
                                 rel="noopener noreferrer"
                             >
-                                м. Дніпро, пров. Самаркандський, 2
+                                м. Дніпро, вул. Антоновича, 77 
                             </a>
                         </div>
                         <div className="footer__container-contact-list-item">
